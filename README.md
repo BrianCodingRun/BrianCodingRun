@@ -50,4 +50,4 @@
 
 ###
 
-🤖 This README.md is updated with pleasure, by Gabot ❤️
+🤖 This README.md is updated with cruelty, by Gabot ❤️
