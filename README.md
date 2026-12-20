@@ -1,53 +1,66 @@
-<div align="center">
-  <img height="200" width="100%" src="https://res.cloudinary.com/duouyfqku/image/upload/v1745392584/Banner_github_cfeal4.png"  />
+ <div align="center">
+  <img width="100%" src="https://res.cloudinary.com/duouyfqku/image/upload/v1745392584/Banner_github_cfeal4.png" alt="Brian Coupama — Nexmyr" />
 </div>
 
-###
+<h1 align="center">Brian Coupama</h1>
 
-<h1 align="left">Hello everyone! I'm Brian, a web developer on Reunion Island👋🏼:</h1>
+<p align="center">
+  <strong>Développeur Web indépendant · Fondateur de Nexmyr</strong>
+</p>
 
-###
+<p align="center">
+  📍 La Réunion, France
+</p>
 
-<p align="left">🎓 I am currently training to be an application developer designer.<br>📱 I mainly create desktop and mobile applications.<br>⚔️ My favorite frameworks are Next.js and Tailwindcss.<br>🌍 Find all the projects I've completed and collaborated on in my portfolio, available at the following URL: https://briancoupama.re</p>
+---
 
-###
+### À propos
 
-<h2 align="left">💻 Tech Stack:</h2>
+Je suis Brian, développeur web indépendant et fondateur de **Nexmyr**, une marque dédiée au développement web et applicatif.
 
-###
+Je conçois et développe des solutions numériques en mettant l'accent sur la qualité du code, l'expérience utilisateur et la fiabilité technique.
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge" height="26" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" height="26" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?logo=tailwindcss&logoColor=black&style=for-the-badge" height="26" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge" height="26" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white&style=for-the-badge" height="26" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/GNU Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge" height="26" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="26" alt="git logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Visual Studio Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="26" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge" height="26" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white&style=for-the-badge" height="26" alt="express logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=for-the-badge" height="26" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=black&style=for-the-badge" height="26" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Three.js-000000?logo=threedotjs&logoColor=white&style=for-the-badge" height="26" alt="threejs logo"  />
-</div>
+J'aime transformer des idées en produits concrets, explorer de nouvelles technologies et construire des solutions utiles, durables et bien pensées.
 
-###
+### Stack technique
 
-![snake gif](https://github.com/BrianCodingRun/BrianCodingRun/blob/output/github-snake-dark.svg)
+**Développement**
 
-###
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge" height="26" />
+  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=for-the-badge" height="26" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" height="26" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white&style=for-the-badge" height="26" />
+  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=for-the-badge" height="26" />
+</p>
 
-🤖 This README.md is updated with love, by Gabot ❤️
+**Outils & environnement**
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge" height="26" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge" height="26" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" height="26" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="26" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=for-the-badge" height="26" />
+</p>
+
+### Découvrir mon travail
+
+<p align="center">
+  <a href="https://nexmyr.com">
+    <img src="https://img.shields.io/badge/NEXMYR-0E0B07?style=for-the-badge&logoColor=D89B42" alt="Nexmyr" />
+  </a>
+  <a href="https://www.linkedin.com/company/nexmyr/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <em>Building meaningful digital experiences.</em>
+</p>
+
+<p align="center">
+  © Brian Coupama · Nexmyr
+</p>
